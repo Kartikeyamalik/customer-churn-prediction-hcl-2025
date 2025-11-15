@@ -1,0 +1,2802 @@
+[
+  {
+    "id": 0,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3714197587882967"
+  },
+  {
+    "id": 1,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3024111714934457"
+  },
+  {
+    "id": 2,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.8420419273907338"
+  },
+  {
+    "id": 3,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.858781752388299"
+  },
+  {
+    "id": 4,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1240093832546607"
+  },
+  {
+    "id": 5,
+    "text": "Support Calls: -1.13415023912985 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9576809884665368"
+  },
+  {
+    "id": 6,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4295490828673594"
+  },
+  {
+    "id": 7,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1697215713228713"
+  },
+  {
+    "id": 8,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.6087438600196021"
+  },
+  {
+    "id": 9,
+    "text": "Support Calls: -0.9268046517057784 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4906073596552042"
+  },
+  {
+    "id": 10,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.6414456018238821"
+  },
+  {
+    "id": 11,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1934266828648175"
+  },
+  {
+    "id": 12,
+    "text": "Support Calls: 0.2768829560953763 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7253055947156449"
+  },
+  {
+    "id": 13,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.184409241998076"
+  },
+  {
+    "id": 14,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.289848949830842"
+  },
+  {
+    "id": 15,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2697611598337637"
+  },
+  {
+    "id": 16,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.955052449879536"
+  },
+  {
+    "id": 17,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9977707881011708"
+  },
+  {
+    "id": 18,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8596990163491005"
+  },
+  {
+    "id": 19,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.3798956195465576"
+  },
+  {
+    "id": 20,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.625695581536124"
+  },
+  {
+    "id": 21,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0533630838345562"
+  },
+  {
+    "id": 22,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.6287318106864908"
+  },
+  {
+    "id": 23,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0093403380361967"
+  },
+  {
+    "id": 24,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2746771590735546"
+  },
+  {
+    "id": 25,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2177373225184191"
+  },
+  {
+    "id": 26,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5813093697440207"
+  },
+  {
+    "id": 27,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6372076714447517"
+  },
+  {
+    "id": 28,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.3291920244717796"
+  },
+  {
+    "id": 29,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5205551705866854"
+  },
+  {
+    "id": 30,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2888318465398505"
+  },
+  {
+    "id": 31,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.7784126446596078"
+  },
+  {
+    "id": 32,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4475602869786638"
+  },
+  {
+    "id": 33,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.3376678852300403"
+  },
+  {
+    "id": 34,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2346042854273584"
+  },
+  {
+    "id": 35,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.1903150459476746"
+  },
+  {
+    "id": 36,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2289254587193234"
+  },
+  {
+    "id": 37,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5450053871174803"
+  },
+  {
+    "id": 38,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3430529238293069"
+  },
+  {
+    "id": 39,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8702938422969267"
+  },
+  {
+    "id": 40,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.6595990245691676"
+  },
+  {
+    "id": 41,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3727428680466331"
+  },
+  {
+    "id": 42,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.265114517139327"
+  },
+  {
+    "id": 43,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2915620697228719"
+  },
+  {
+    "id": 44,
+    "text": "Support Calls: -0.8362486451636605 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2845586845265216"
+  },
+  {
+    "id": 45,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.8207919484509123"
+  },
+  {
+    "id": 46,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.1372834561821454"
+  },
+  {
+    "id": 47,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.6299335119152545"
+  },
+  {
+    "id": 48,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.3207161637135187"
+  },
+  {
+    "id": 49,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.0454022585448266"
+  },
+  {
+    "id": 50,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6214849497381775"
+  },
+  {
+    "id": 51,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.6892645372230808"
+  },
+  {
+    "id": 52,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5185456208290989"
+  },
+  {
+    "id": 53,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.6414456018238821"
+  },
+  {
+    "id": 54,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2139899960444067"
+  },
+  {
+    "id": 55,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.6382219077179725"
+  },
+  {
+    "id": 56,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4358880306956774"
+  },
+  {
+    "id": 57,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.7696825080785992"
+  },
+  {
+    "id": 58,
+    "text": "Support Calls: -0.6183638415209148 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.216848392804009"
+  },
+  {
+    "id": 59,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.7572229927639555"
+  },
+  {
+    "id": 60,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2702697114792592"
+  },
+  {
+    "id": 61,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.0708298408196093"
+  },
+  {
+    "id": 62,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3998414288305973"
+  },
+  {
+    "id": 63,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3490284056638807"
+  },
+  {
+    "id": 64,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0102482511561918"
+  },
+  {
+    "id": 65,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2152520243173393"
+  },
+  {
+    "id": 66,
+    "text": "Support Calls: -0.3350468221579503 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9835673573290316"
+  },
+  {
+    "id": 67,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3163266638596008"
+  },
+  {
+    "id": 68,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5956486551480892"
+  },
+  {
+    "id": 69,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6331392582807863"
+  },
+  {
+    "id": 70,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.7445092016265642"
+  },
+  {
+    "id": 71,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.2207010067660398"
+  },
+  {
+    "id": 72,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.5707540560822155"
+  },
+  {
+    "id": 73,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1680838591976173"
+  },
+  {
+    "id": 74,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.4309023535709104"
+  },
+  {
+    "id": 75,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5494128347117758"
+  },
+  {
+    "id": 76,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.1908056498527926"
+  },
+  {
+    "id": 77,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.922350708075256"
+  },
+  {
+    "id": 78,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.4381765131004076"
+  },
+  {
+    "id": 79,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.381176349501103"
+  },
+  {
+    "id": 80,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.1852539610561315"
+  },
+  {
+    "id": 81,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4642153533686463"
+  },
+  {
+    "id": 82,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.412485304162071"
+  },
+  {
+    "id": 83,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9041972853299703"
+  },
+  {
+    "id": 84,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2170413059173808"
+  },
+  {
+    "id": 85,
+    "text": "Support Calls: -0.8520138487081086 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2299703983424713"
+  },
+  {
+    "id": 86,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4308779220074968"
+  },
+  {
+    "id": 87,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.1001318874797783"
+  },
+  {
+    "id": 88,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7934601645232916"
+  },
+  {
+    "id": 89,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.3675725929840945"
+  },
+  {
+    "id": 90,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3720827469263506"
+  },
+  {
+    "id": 91,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5312594119664903"
+  },
+  {
+    "id": 92,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.385202383361277"
+  },
+  {
+    "id": 93,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8406283296430135"
+  },
+  {
+    "id": 94,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3536901290809243"
+  },
+  {
+    "id": 95,
+    "text": "Support Calls: -0.1739254622370699 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5059315370242262"
+  },
+  {
+    "id": 96,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3023394102266764"
+  },
+  {
+    "id": 97,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8982218034953965"
+  },
+  {
+    "id": 98,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0581943244667648"
+  },
+  {
+    "id": 99,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.0142319057125747"
+  },
+  {
+    "id": 100,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2291100566570958"
+  },
+  {
+    "id": 101,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0778008613995315"
+  },
+  {
+    "id": 102,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.26153670788048"
+  },
+  {
+    "id": 103,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0777584820957403"
+  },
+  {
+    "id": 104,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.007875010143879"
+  },
+  {
+    "id": 105,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2620236949803325"
+  },
+  {
+    "id": 106,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.014246986435182"
+  },
+  {
+    "id": 107,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.197758722692337"
+  },
+  {
+    "id": 108,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8574529132481615"
+  },
+  {
+    "id": 109,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.269294987492059"
+  },
+  {
+    "id": 110,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7516317916812739"
+  },
+  {
+    "id": 111,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4467550802066288"
+  },
+  {
+    "id": 112,
+    "text": "Support Calls: -1.0351649117742323 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1822371260679352"
+  },
+  {
+    "id": 113,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.7231679802561245"
+  },
+  {
+    "id": 114,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.1978161827187357"
+  },
+  {
+    "id": 115,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.3998232431692772"
+  },
+  {
+    "id": 116,
+    "text": "Support Calls: -0.3292586860132407 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4254345650536226"
+  },
+  {
+    "id": 117,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1328939563282274"
+  },
+  {
+    "id": 118,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1584731080777977"
+  },
+  {
+    "id": 119,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.6384093726735154"
+  },
+  {
+    "id": 120,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5709415210377584"
+  },
+  {
+    "id": 121,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6244938803073603"
+  },
+  {
+    "id": 122,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.0906662220117105"
+  },
+  {
+    "id": 123,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5227835512082294"
+  },
+  {
+    "id": 124,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1795111904986625"
+  },
+  {
+    "id": 125,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.2613851384056922"
+  },
+  {
+    "id": 126,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2533603692665285"
+  },
+  {
+    "id": 127,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8263041249615526"
+  },
+  {
+    "id": 128,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -2.003022954753522"
+  },
+  {
+    "id": 129,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.4436161447083018"
+  },
+  {
+    "id": 130,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.536850613049172"
+  },
+  {
+    "id": 131,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.296747425508018"
+  },
+  {
+    "id": 132,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8601228093870137"
+  },
+  {
+    "id": 133,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.957722346018388"
+  },
+  {
+    "id": 134,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6404284985328907"
+  },
+  {
+    "id": 135,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2008524118691022"
+  },
+  {
+    "id": 136,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0409129193607187"
+  },
+  {
+    "id": 137,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2456049566727196"
+  },
+  {
+    "id": 138,
+    "text": "Support Calls: -0.3674682654250873 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2583458065586796"
+  },
+  {
+    "id": 139,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.8179130228108742"
+  },
+  {
+    "id": 140,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5404708016118105"
+  },
+  {
+    "id": 141,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.765547284047429"
+  },
+  {
+    "id": 142,
+    "text": "Support Calls: -0.1190985976016449 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2726748514599069"
+  },
+  {
+    "id": 143,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.0323853284578602"
+  },
+  {
+    "id": 144,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.456569130945834"
+  },
+  {
+    "id": 145,
+    "text": "Support Calls: -1.0624903136760964 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1728953830409985"
+  },
+  {
+    "id": 146,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.0270972663247535"
+  },
+  {
+    "id": 147,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.0113472460369954"
+  },
+  {
+    "id": 148,
+    "text": "Support Calls: -0.3731290834773576 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0595981755739778"
+  },
+  {
+    "id": 149,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.9816817333830824"
+  },
+  {
+    "id": 150,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4746227143609296"
+  },
+  {
+    "id": 151,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7534964810480916"
+  },
+  {
+    "id": 152,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.463452525900403"
+  },
+  {
+    "id": 153,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.4646542271291667"
+  },
+  {
+    "id": 154,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.39718637549341"
+  },
+  {
+    "id": 155,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.36613169665519"
+  },
+  {
+    "id": 156,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3127941009223155"
+  },
+  {
+    "id": 157,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.51989889153265"
+  },
+  {
+    "id": 158,
+    "text": "Support Calls: -0.1722764173094364 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0513686841686989"
+  },
+  {
+    "id": 159,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4169868612047554"
+  },
+  {
+    "id": 160,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2465796806599196"
+  },
+  {
+    "id": 161,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.075663948469589"
+  },
+  {
+    "id": 162,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.1384851574109092"
+  },
+  {
+    "id": 163,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1316800372408866"
+  },
+  {
+    "id": 164,
+    "text": "Support Calls: -0.3140386292374013 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6625412106845076"
+  },
+  {
+    "id": 165,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.135917967620017"
+  },
+  {
+    "id": 166,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3617996568276706"
+  },
+  {
+    "id": 167,
+    "text": "Support Calls: -0.480348596270882 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5863604291147958"
+  },
+  {
+    "id": 168,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5889951044528542"
+  },
+  {
+    "id": 169,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3215910483705289"
+  },
+  {
+    "id": 170,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3604284383837419"
+  },
+  {
+    "id": 171,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1743409154361232"
+  },
+  {
+    "id": 172,
+    "text": "Support Calls: -0.5736631343013008 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4442456053489991"
+  },
+  {
+    "id": 173,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.100343783998735"
+  },
+  {
+    "id": 174,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.4422628740047507"
+  },
+  {
+    "id": 175,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.0754850804136168"
+  },
+  {
+    "id": 176,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.536850613049172"
+  },
+  {
+    "id": 177,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.7572229927639555"
+  },
+  {
+    "id": 178,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.581154933251463"
+  },
+  {
+    "id": 179,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4800048859424253"
+  },
+  {
+    "id": 180,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8358394683145961"
+  },
+  {
+    "id": 181,
+    "text": "Support Calls: -0.7730133124190189 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2070683120519789"
+  },
+  {
+    "id": 182,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0016028731827659"
+  },
+  {
+    "id": 183,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.7911264357969992"
+  },
+  {
+    "id": 184,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.1852539610561315"
+  },
+  {
+    "id": 185,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -2.0835436319570007"
+  },
+  {
+    "id": 186,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.7146921194978636"
+  },
+  {
+    "id": 187,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.727405910635255"
+  },
+  {
+    "id": 188,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2654714993100353"
+  },
+  {
+    "id": 189,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.8630196827674295"
+  },
+  {
+    "id": 190,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9968808227215534"
+  },
+  {
+    "id": 191,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2135662030064935"
+  },
+  {
+    "id": 192,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.7635554567692376"
+  },
+  {
+    "id": 193,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.163912739685692"
+  },
+  {
+    "id": 194,
+    "text": "Support Calls: -0.3463690132871341 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2610408494440772"
+  },
+  {
+    "id": 195,
+    "text": "Support Calls: -0.6581443336162659 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5839316275884187"
+  },
+  {
+    "id": 196,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9700123441178662"
+  },
+  {
+    "id": 197,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.879066358181727"
+  },
+  {
+    "id": 198,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.6258471510109114"
+  },
+  {
+    "id": 199,
+    "text": "Support Calls: -0.200105605928141 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4278774946204197"
+  },
+  {
+    "id": 200,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.2049387727734452"
+  },
+  {
+    "id": 201,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1990904288502452"
+  },
+  {
+    "id": 202,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.082038791778662"
+  },
+  {
+    "id": 203,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9836584799386664"
+  },
+  {
+    "id": 204,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.587705777598737"
+  },
+  {
+    "id": 205,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.9140264167917824"
+  },
+  {
+    "id": 206,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1667973993612711"
+  },
+  {
+    "id": 207,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2600318677021411"
+  },
+  {
+    "id": 208,
+    "text": "Support Calls: -0.2254237777916168 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1195427265016973"
+  },
+  {
+    "id": 209,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0444210507345908"
+  },
+  {
+    "id": 210,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.5029471700161283"
+  },
+  {
+    "id": 211,
+    "text": "Support Calls: -1.057767336772642 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1054197255835183"
+  },
+  {
+    "id": 212,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8141009376980103"
+  },
+  {
+    "id": 213,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.1964629120151843"
+  },
+  {
+    "id": 214,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2273394767386676"
+  },
+  {
+    "id": 215,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.653538784127011"
+  },
+  {
+    "id": 216,
+    "text": "Support Calls: -0.6552709954972107 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3837199397293914"
+  },
+  {
+    "id": 217,
+    "text": "Support Calls: -0.1807209945305986 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0187774270473348"
+  },
+  {
+    "id": 218,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.7219662790273608"
+  },
+  {
+    "id": 219,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0812910450330255"
+  },
+  {
+    "id": 220,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5015938993125771"
+  },
+  {
+    "id": 221,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.1174470749900443"
+  },
+  {
+    "id": 222,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.9974317536708404"
+  },
+  {
+    "id": 223,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7897731650934481"
+  },
+  {
+    "id": 224,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.0737145004951885"
+  },
+  {
+    "id": 225,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.7909748663222117"
+  },
+  {
+    "id": 226,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2301365107888935"
+  },
+  {
+    "id": 227,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8236766081264917"
+  },
+  {
+    "id": 228,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.567832751138386"
+  },
+  {
+    "id": 229,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1777312597394278"
+  },
+  {
+    "id": 230,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0434736253285747"
+  },
+  {
+    "id": 231,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.1353735204937663"
+  },
+  {
+    "id": 232,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.9774438030039518"
+  },
+  {
+    "id": 233,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.3630954675048232"
+  },
+  {
+    "id": 234,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.7741747142804771"
+  },
+  {
+    "id": 235,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2983248105891028"
+  },
+  {
+    "id": 236,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8732603935623182"
+  },
+  {
+    "id": 237,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0137657333708703"
+  },
+  {
+    "id": 238,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.676702315560477"
+  },
+  {
+    "id": 239,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.1207131483997457"
+  },
+  {
+    "id": 240,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2812215195977934"
+  },
+  {
+    "id": 241,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3319071669321938"
+  },
+  {
+    "id": 242,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.4475997992646843"
+  },
+  {
+    "id": 243,
+    "text": "Support Calls: -0.7836516921490622 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3298150087969076"
+  },
+  {
+    "id": 244,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2386454000101393"
+  },
+  {
+    "id": 245,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4973559689334466"
+  },
+  {
+    "id": 246,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.016008969454039"
+  },
+  {
+    "id": 247,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0222839734329225"
+  },
+  {
+    "id": 248,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1322137964380945"
+  },
+  {
+    "id": 249,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2206341958988349"
+  },
+  {
+    "id": 250,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.9774438030039518"
+  },
+  {
+    "id": 251,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7827382006640916"
+  },
+  {
+    "id": 252,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1879870512569234"
+  },
+  {
+    "id": 253,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6541593929612735"
+  },
+  {
+    "id": 254,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.110669253401206"
+  },
+  {
+    "id": 255,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.9253869372256226"
+  },
+  {
+    "id": 256,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.4688921575082971"
+  },
+  {
+    "id": 257,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1033800131491018"
+  },
+  {
+    "id": 258,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5627199361022454"
+  },
+  {
+    "id": 259,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.0537265498283"
+  },
+  {
+    "id": 260,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.0281473980787298"
+  },
+  {
+    "id": 261,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1340956575569911"
+  },
+  {
+    "id": 262,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3790329527481245"
+  },
+  {
+    "id": 263,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.0139747628720563"
+  },
+  {
+    "id": 264,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.964881581341348"
+  },
+  {
+    "id": 265,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.8757334739048208"
+  },
+  {
+    "id": 266,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.3237523928638857"
+  },
+  {
+    "id": 267,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5136023230081233"
+  },
+  {
+    "id": 268,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.596072448186002"
+  },
+  {
+    "id": 269,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.849358466224022"
+  },
+  {
+    "id": 270,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.141521386561276"
+  },
+  {
+    "id": 271,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7601076524395348"
+  },
+  {
+    "id": 272,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6912836630824563"
+  },
+  {
+    "id": 273,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4297006523421467"
+  },
+  {
+    "id": 274,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.1004953534735225"
+  },
+  {
+    "id": 275,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.5651628549995339"
+  },
+  {
+    "id": 276,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.3969989105378668"
+  },
+  {
+    "id": 277,
+    "text": "Support Calls: -0.6103200240666103 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.479960064792428"
+  },
+  {
+    "id": 278,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6722125973315163"
+  },
+  {
+    "id": 279,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.3673333978839537"
+  },
+  {
+    "id": 280,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2485197777935134"
+  },
+  {
+    "id": 281,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.4775195877413454"
+  },
+  {
+    "id": 282,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4693432491273943"
+  },
+  {
+    "id": 283,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3968473410630794"
+  },
+  {
+    "id": 284,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.0186214055664926"
+  },
+  {
+    "id": 285,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4931000908139385"
+  },
+  {
+    "id": 286,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.510069760070838"
+  },
+  {
+    "id": 287,
+    "text": "Support Calls: -0.64067431460574 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3760531555836888"
+  },
+  {
+    "id": 288,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.264421367556059"
+  },
+  {
+    "id": 289,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1175526483557752"
+  },
+  {
+    "id": 290,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1015332715226622"
+  },
+  {
+    "id": 291,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.441754322359255"
+  },
+  {
+    "id": 292,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.53038452730948"
+  },
+  {
+    "id": 293,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8888135980537268"
+  },
+  {
+    "id": 294,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.4054747712961275"
+  },
+  {
+    "id": 295,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4449902301700014"
+  },
+  {
+    "id": 296,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.0637733118446099"
+  },
+  {
+    "id": 297,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.1839006903525804"
+  },
+  {
+    "id": 298,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2007252739577283"
+  },
+  {
+    "id": 299,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0186214055664926"
+  },
+  {
+    "id": 300,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.9423386587421444"
+  },
+  {
+    "id": 301,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.6838249056151867"
+  },
+  {
+    "id": 302,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.9225022775500435"
+  },
+  {
+    "id": 303,
+    "text": "Support Calls: 0.1106014200858953 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8064507487114838"
+  },
+  {
+    "id": 304,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9474665545008925"
+  },
+  {
+    "id": 305,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6987000412459345"
+  },
+  {
+    "id": 306,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.7994507270804727"
+  },
+  {
+    "id": 307,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2746103482063501"
+  },
+  {
+    "id": 308,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2303663550482279"
+  },
+  {
+    "id": 309,
+    "text": "Support Calls: -0.6657124955377701 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4784648162349685"
+  },
+  {
+    "id": 310,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -2.189619029346636"
+  },
+  {
+    "id": 311,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2347558549021458"
+  },
+  {
+    "id": 312,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3025627409682332"
+  },
+  {
+    "id": 313,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.3927609801587364"
+  },
+  {
+    "id": 314,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.6470368029065636"
+  },
+  {
+    "id": 315,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.0961058536196044"
+  },
+  {
+    "id": 316,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.39439869228399"
+  },
+  {
+    "id": 317,
+    "text": "Support Calls: -0.7178614982442888 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2275498515852586"
+  },
+  {
+    "id": 318,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.1310867269878084"
+  },
+  {
+    "id": 319,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2591146037413396"
+  },
+  {
+    "id": 320,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4454987818154971"
+  },
+  {
+    "id": 321,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0227077664708356"
+  },
+  {
+    "id": 322,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1394627484158795"
+  },
+  {
+    "id": 323,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9551372084871184"
+  },
+  {
+    "id": 324,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0991420827699714"
+  },
+  {
+    "id": 325,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.1399260537398133"
+  },
+  {
+    "id": 326,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.723252738863707"
+  },
+  {
+    "id": 327,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3608946107254457"
+  },
+  {
+    "id": 328,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7398503452272914"
+  },
+  {
+    "id": 329,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.5524490638621425"
+  },
+  {
+    "id": 330,
+    "text": "Support Calls: -0.9076143923109112 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1139620410794259"
+  },
+  {
+    "id": 331,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.1754248295943197"
+  },
+  {
+    "id": 332,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0816394303041623"
+  },
+  {
+    "id": 333,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.9308265688335168"
+  },
+  {
+    "id": 334,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9551795877909096"
+  },
+  {
+    "id": 335,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3923127555574096"
+  },
+  {
+    "id": 336,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.451092849915949"
+  },
+  {
+    "id": 337,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.710862901434039"
+  },
+  {
+    "id": 338,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0889616990192519"
+  },
+  {
+    "id": 339,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.32758161092771"
+  },
+  {
+    "id": 340,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4592296762438798"
+  },
+  {
+    "id": 341,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3440097000761289"
+  },
+  {
+    "id": 342,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.34713565853218"
+  },
+  {
+    "id": 343,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5005344167177945"
+  },
+  {
+    "id": 344,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.0791541321030826"
+  },
+  {
+    "id": 345,
+    "text": "Support Calls: -1.0575365283428395 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0485484221818795"
+  },
+  {
+    "id": 346,
+    "text": "Support Calls: -0.5701081571364595 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1194817243832498"
+  },
+  {
+    "id": 347,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7873999240811352"
+  },
+  {
+    "id": 348,
+    "text": "Support Calls: -0.8367606092238814 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3486053134338596"
+  },
+  {
+    "id": 349,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1925790967889913"
+  },
+  {
+    "id": 350,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.268507728460402"
+  },
+  {
+    "id": 351,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3036128727222094"
+  },
+  {
+    "id": 352,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3321614427549414"
+  },
+  {
+    "id": 353,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.2444334168891704"
+  },
+  {
+    "id": 354,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5663645562282976"
+  },
+  {
+    "id": 355,
+    "text": "Support Calls: 0.2859257326497516 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.392319190960527"
+  },
+  {
+    "id": 356,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.1649750892982452"
+  },
+  {
+    "id": 357,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4002046569033986"
+  },
+  {
+    "id": 358,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4253111524882289"
+  },
+  {
+    "id": 359,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6780613202995692"
+  },
+  {
+    "id": 360,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.984717962533449"
+  },
+  {
+    "id": 361,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5058318296917076"
+  },
+  {
+    "id": 362,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.0652386397369276"
+  },
+  {
+    "id": 363,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.833505739588304"
+  },
+  {
+    "id": 364,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6706873214398822"
+  },
+  {
+    "id": 365,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2074212039567542"
+  },
+  {
+    "id": 366,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.0749162017239522"
+  },
+  {
+    "id": 367,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7609128592115699"
+  },
+  {
+    "id": 368,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3821086941845118"
+  },
+  {
+    "id": 369,
+    "text": "Support Calls: -0.41029852169881 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3827230974122606"
+  },
+  {
+    "id": 370,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.8460679612509077"
+  },
+  {
+    "id": 371,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.6173712902526505"
+  },
+  {
+    "id": 372,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.9691195117204785"
+  },
+  {
+    "id": 373,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.1342472270317787"
+  },
+  {
+    "id": 374,
+    "text": "Support Calls: -1.0167994390737212 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6431239823443305"
+  },
+  {
+    "id": 375,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3206766514274977"
+  },
+  {
+    "id": 376,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.5289256832401978"
+  },
+  {
+    "id": 377,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -2.236109125605697"
+  },
+  {
+    "id": 378,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.2062920434769964"
+  },
+  {
+    "id": 379,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0169592618778254"
+  },
+  {
+    "id": 380,
+    "text": "Support Calls: -0.7544286511282366 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1850292002945872"
+  },
+  {
+    "id": 381,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9677662410169272"
+  },
+  {
+    "id": 382,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2566055636362267"
+  },
+  {
+    "id": 383,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4583490617050687"
+  },
+  {
+    "id": 384,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7734147538300045"
+  },
+  {
+    "id": 385,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.13906338694138"
+  },
+  {
+    "id": 386,
+    "text": "Support Calls: -0.8766998471648868 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3872974964448339"
+  },
+  {
+    "id": 387,
+    "text": "Support Calls: 0.1763817846644821 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0234805366066282"
+  },
+  {
+    "id": 388,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4041215005925766"
+  },
+  {
+    "id": 389,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9006374238115006"
+  },
+  {
+    "id": 390,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5841638638206454"
+  },
+  {
+    "id": 391,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6350887062551864"
+  },
+  {
+    "id": 392,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1385878637588692"
+  },
+  {
+    "id": 393,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3714624256968829"
+  },
+  {
+    "id": 394,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7389180005438826"
+  },
+  {
+    "id": 395,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2228802989997744"
+  },
+  {
+    "id": 396,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.7021298978352597"
+  },
+  {
+    "id": 397,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.191985786535913"
+  },
+  {
+    "id": 398,
+    "text": "Support Calls: -0.6710922857444381 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3775501693739529"
+  },
+  {
+    "id": 399,
+    "text": "Support Calls: -0.7279991974704065 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1768558538553063"
+  },
+  {
+    "id": 400,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.435140283950041"
+  },
+  {
+    "id": 401,
+    "text": "Support Calls: -0.1911008018181358 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0758474784831663"
+  },
+  {
+    "id": 402,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.8504574611048257"
+  },
+  {
+    "id": 403,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7827382006640916"
+  },
+  {
+    "id": 404,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.8460679612509077"
+  },
+  {
+    "id": 405,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0081867459930252"
+  },
+  {
+    "id": 406,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5478720990526815"
+  },
+  {
+    "id": 407,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8024869562308394"
+  },
+  {
+    "id": 408,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.9816817333830824"
+  },
+  {
+    "id": 409,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5960300688822108"
+  },
+  {
+    "id": 410,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2768140720034979"
+  },
+  {
+    "id": 411,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.610118935760418"
+  },
+  {
+    "id": 412,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.8123160876926516"
+  },
+  {
+    "id": 413,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.7784126446596078"
+  },
+  {
+    "id": 414,
+    "text": "Support Calls: -0.8037554656010191 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5919068016906307"
+  },
+  {
+    "id": 415,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1662615491345914"
+  },
+  {
+    "id": 416,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4827351091254463"
+  },
+  {
+    "id": 417,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3633526103453416"
+  },
+  {
+    "id": 418,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7897731650934481"
+  },
+  {
+    "id": 419,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5370229972821078"
+  },
+  {
+    "id": 420,
+    "text": "Support Calls: -0.336908305064214 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2266956600825905"
+  },
+  {
+    "id": 421,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2198289891268003"
+  },
+  {
+    "id": 422,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5948283676534472"
+  },
+  {
+    "id": 423,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.9987850243743917"
+  },
+  {
+    "id": 424,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4847937472708428"
+  },
+  {
+    "id": 425,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.461273233666669"
+  },
+  {
+    "id": 426,
+    "text": "Support Calls: -0.3357539567322802 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1804011370203166"
+  },
+  {
+    "id": 427,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3290404549969921"
+  },
+  {
+    "id": 428,
+    "text": "Support Calls: -0.55764306252573 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5794871645333005"
+  },
+  {
+    "id": 429,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1565143092625911"
+  },
+  {
+    "id": 430,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.380074487602529"
+  },
+  {
+    "id": 431,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.209328272627363"
+  },
+  {
+    "id": 432,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.239248061104024"
+  },
+  {
+    "id": 433,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3134966013463898"
+  },
+  {
+    "id": 434,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.0454022585448266"
+  },
+  {
+    "id": 435,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5199592185768189"
+  },
+  {
+    "id": 436,
+    "text": "Support Calls: -0.216522215920954 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3916482305330049"
+  },
+  {
+    "id": 437,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4519677345729593"
+  },
+  {
+    "id": 438,
+    "text": "Support Calls: -0.7664175569528464 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.053010742705871"
+  },
+  {
+    "id": 439,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.202054113097866"
+  },
+  {
+    "id": 440,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3518254397141067"
+  },
+  {
+    "id": 441,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0660344956681563"
+  },
+  {
+    "id": 442,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1143318212676361"
+  },
+  {
+    "id": 443,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.2700125686387405"
+  },
+  {
+    "id": 444,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.012000883334243"
+  },
+  {
+    "id": 445,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.060340588237514"
+  },
+  {
+    "id": 446,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.8545438220091686"
+  },
+  {
+    "id": 447,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.2359575561309095"
+  },
+  {
+    "id": 448,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.8146469494011728"
+  },
+  {
+    "id": 449,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.8504574611048257"
+  },
+  {
+    "id": 450,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.2403470559848278"
+  },
+  {
+    "id": 451,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5385637329412021"
+  },
+  {
+    "id": 452,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.388523049779606"
+  },
+  {
+    "id": 453,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.4504995396628708"
+  },
+  {
+    "id": 454,
+    "text": "Support Calls: -0.4161581480615262 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0285459368337976"
+  },
+  {
+    "id": 455,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8474513975534136"
+  },
+  {
+    "id": 456,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.3080023725761274"
+  },
+  {
+    "id": 457,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.350381676367432"
+  },
+  {
+    "id": 458,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4551282346169294"
+  },
+  {
+    "id": 459,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4548646079533756"
+  },
+  {
+    "id": 460,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.8418300308717772"
+  },
+  {
+    "id": 461,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8067248866099699"
+  },
+  {
+    "id": 462,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1019297659793909"
+  },
+  {
+    "id": 463,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.9267402079291736"
+  },
+  {
+    "id": 464,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4168352917299679"
+  },
+  {
+    "id": 465,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3376434536666268"
+  },
+  {
+    "id": 466,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.306225308834663"
+  },
+  {
+    "id": 467,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2644120167152526"
+  },
+  {
+    "id": 468,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3930425545626683"
+  },
+  {
+    "id": 469,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8745317726760572"
+  },
+  {
+    "id": 470,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.151047379073513"
+  },
+  {
+    "id": 471,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2181611155563322"
+  },
+  {
+    "id": 472,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.82699657345735"
+  },
+  {
+    "id": 473,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0337508170199885"
+  },
+  {
+    "id": 474,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1795111904986625"
+  },
+  {
+    "id": 475,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1396473463536518"
+  },
+  {
+    "id": 476,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3025627409682332"
+  },
+  {
+    "id": 477,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2315680562769916"
+  },
+  {
+    "id": 478,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0751309652606794"
+  },
+  {
+    "id": 479,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5578886954700367"
+  },
+  {
+    "id": 480,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.202054113097866"
+  },
+  {
+    "id": 481,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.7106057585935206"
+  },
+  {
+    "id": 482,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2097944449690676"
+  },
+  {
+    "id": 483,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.1555884484022183"
+  },
+  {
+    "id": 484,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6287318106864908"
+  },
+  {
+    "id": 485,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.371852902667016"
+  },
+  {
+    "id": 486,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5143076904499685"
+  },
+  {
+    "id": 487,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.695536674184194"
+  },
+  {
+    "id": 488,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.2049387727734452"
+  },
+  {
+    "id": 489,
+    "text": "Support Calls: -0.3021076593158682 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4408076468541126"
+  },
+  {
+    "id": 490,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7102695911809608"
+  },
+  {
+    "id": 491,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0467519124431124"
+  },
+  {
+    "id": 492,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.1894674598718484"
+  },
+  {
+    "id": 493,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6471668078357083"
+  },
+  {
+    "id": 494,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.8547557185281252"
+  },
+  {
+    "id": 495,
+    "text": "Support Calls: -0.9062813454471504 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.00190842162691"
+  },
+  {
+    "id": 496,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.9182643471709129"
+  },
+  {
+    "id": 497,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.7612066473203385"
+  },
+  {
+    "id": 498,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.5834678472196069"
+  },
+  {
+    "id": 499,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.705014557510839"
+  },
+  {
+    "id": 500,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3537899684111141"
+  },
+  {
+    "id": 501,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2927486902290284"
+  },
+  {
+    "id": 502,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5127971162360887"
+  },
+  {
+    "id": 503,
+    "text": "Support Calls: -0.0926163656233097 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.323400488393496"
+  },
+  {
+    "id": 504,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.7212609115855159"
+  },
+  {
+    "id": 505,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.9055505560335213"
+  },
+  {
+    "id": 506,
+    "text": "Support Calls: -0.2151253881143448 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4439979533710847"
+  },
+  {
+    "id": 507,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0534995725867364"
+  },
+  {
+    "id": 508,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2628533333157808"
+  },
+  {
+    "id": 509,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9126731460882312"
+  },
+  {
+    "id": 510,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.2261284246690975"
+  },
+  {
+    "id": 511,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5972166893883673"
+  },
+  {
+    "id": 512,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4999561871873235"
+  },
+  {
+    "id": 513,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8986879758371009"
+  },
+  {
+    "id": 514,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.6638369549482981"
+  },
+  {
+    "id": 515,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2689135737579371"
+  },
+  {
+    "id": 516,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4594839520666274"
+  },
+  {
+    "id": 517,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4774376961515333"
+  },
+  {
+    "id": 518,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.7683866974014465"
+  },
+  {
+    "id": 519,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1759757605436063"
+  },
+  {
+    "id": 520,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -2.303916011671784"
+  },
+  {
+    "id": 521,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5088558409834971"
+  },
+  {
+    "id": 522,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.4744531971457642"
+  },
+  {
+    "id": 523,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0566112095038792"
+  },
+  {
+    "id": 524,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1999803942298627"
+  },
+  {
+    "id": 525,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.075424753369448"
+  },
+  {
+    "id": 526,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7358243113671172"
+  },
+  {
+    "id": 527,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.303764442196997"
+  },
+  {
+    "id": 528,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4931180385543162"
+  },
+  {
+    "id": 529,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6462344631522995"
+  },
+  {
+    "id": 530,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3405525449056198"
+  },
+  {
+    "id": 531,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.477225799632577"
+  },
+  {
+    "id": 532,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1298577271778607"
+  },
+  {
+    "id": 533,
+    "text": "Support Calls: -0.3954722388804725 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1435092618383343"
+  },
+  {
+    "id": 534,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2297550970547722"
+  },
+  {
+    "id": 535,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.6583973233404039"
+  },
+  {
+    "id": 536,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7073030399155692"
+  },
+  {
+    "id": 537,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1637783117584688"
+  },
+  {
+    "id": 538,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.413926200490975"
+  },
+  {
+    "id": 539,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0823354469052013"
+  },
+  {
+    "id": 540,
+    "text": "Support Calls: -0.7762860872316344 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3551648817354514"
+  },
+  {
+    "id": 541,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.685178176318738"
+  },
+  {
+    "id": 542,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.5009309111745232"
+  },
+  {
+    "id": 543,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4366084788601294"
+  },
+  {
+    "id": 544,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.6809402459396074"
+  },
+  {
+    "id": 545,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.2416363828389445"
+  },
+  {
+    "id": 546,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.388523049779606"
+  },
+  {
+    "id": 547,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.8079265878387336"
+  },
+  {
+    "id": 548,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.939453999066565"
+  },
+  {
+    "id": 549,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.450890304237799"
+  },
+  {
+    "id": 550,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.7930938315117769"
+  },
+  {
+    "id": 551,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -2.30344983933008"
+  },
+  {
+    "id": 552,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4034010524281246"
+  },
+  {
+    "id": 553,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.3363146145264893"
+  },
+  {
+    "id": 554,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8922463216608223"
+  },
+  {
+    "id": 555,
+    "text": "Support Calls: -1.0446168217540317 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0339680961562174"
+  },
+  {
+    "id": 556,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0174678135233211"
+  },
+  {
+    "id": 557,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.8051116060481296"
+  },
+  {
+    "id": 558,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2592417416527134"
+  },
+  {
+    "id": 559,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3068006713473637"
+  },
+  {
+    "id": 560,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1549462750223128"
+  },
+  {
+    "id": 561,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.264421367556059"
+  },
+  {
+    "id": 562,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.435140283950041"
+  },
+  {
+    "id": 563,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2819240200218678"
+  },
+  {
+    "id": 564,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4855048445944883"
+  },
+  {
+    "id": 565,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6372076714447517"
+  },
+  {
+    "id": 566,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.3968473410630794"
+  },
+  {
+    "id": 567,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5736387157577948"
+  },
+  {
+    "id": 568,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -2.2403470559848278"
+  },
+  {
+    "id": 569,
+    "text": "Support Calls: -0.2872836347753771 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3239022966300958"
+  },
+  {
+    "id": 570,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.5622781953239546"
+  },
+  {
+    "id": 571,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.4478540750874322"
+  },
+  {
+    "id": 572,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2345769868461744"
+  },
+  {
+    "id": 573,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3555971977515327"
+  },
+  {
+    "id": 574,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0862767221577924"
+  },
+  {
+    "id": 575,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2045724397619306"
+  },
+  {
+    "id": 576,
+    "text": "Support Calls: -0.8273396396623851 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1843656484435906"
+  },
+  {
+    "id": 577,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1607098603379303"
+  },
+  {
+    "id": 578,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4053232018213403"
+  },
+  {
+    "id": 579,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.33342995485091"
+  },
+  {
+    "id": 580,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.2700125686387405"
+  },
+  {
+    "id": 581,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2036918252231197"
+  },
+  {
+    "id": 582,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1443514490744867"
+  },
+  {
+    "id": 583,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2491335853245184"
+  },
+  {
+    "id": 584,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.5015938993125771"
+  },
+  {
+    "id": 585,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1118558739073627"
+  },
+  {
+    "id": 586,
+    "text": "Support Calls: -0.2610719980299134 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2873223993567035"
+  },
+  {
+    "id": 587,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1033800131491018"
+  },
+  {
+    "id": 588,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3152765321056246"
+  },
+  {
+    "id": 589,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3965930652403318"
+  },
+  {
+    "id": 590,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7558697220604044"
+  },
+  {
+    "id": 591,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.2740989295430836"
+  },
+  {
+    "id": 592,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3159301694028721"
+  },
+  {
+    "id": 593,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3836099175575851"
+  },
+  {
+    "id": 594,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.263930763650941"
+  },
+  {
+    "id": 595,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4286411697473642"
+  },
+  {
+    "id": 596,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.6427988725274332"
+  },
+  {
+    "id": 597,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.8121645182178641"
+  },
+  {
+    "id": 598,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8803801165992572"
+  },
+  {
+    "id": 599,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4455081326563035"
+  },
+  {
+    "id": 600,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1029044899665909"
+  },
+  {
+    "id": 601,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.286812720680475"
+  },
+  {
+    "id": 602,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.7177283486482303"
+  },
+  {
+    "id": 603,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.3842851194004755"
+  },
+  {
+    "id": 604,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0146707794730951"
+  },
+  {
+    "id": 605,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2381641469458281"
+  },
+  {
+    "id": 606,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3625474035733071"
+  },
+  {
+    "id": 607,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0897338773283016"
+  },
+  {
+    "id": 608,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3379674073743501"
+  },
+  {
+    "id": 609,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4222749233378621"
+  },
+  {
+    "id": 610,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.1923765511108413"
+  },
+  {
+    "id": 611,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -2.07930570157787"
+  },
+  {
+    "id": 612,
+    "text": "Support Calls: -0.270735750394226 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3257547527187472"
+  },
+  {
+    "id": 613,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.3867843103153064"
+  },
+  {
+    "id": 614,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.4180369929587317"
+  },
+  {
+    "id": 615,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.8123160876926516"
+  },
+  {
+    "id": 616,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.401603173928512"
+  },
+  {
+    "id": 617,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.227633264847436"
+  },
+  {
+    "id": 618,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.854695391483956"
+  },
+  {
+    "id": 619,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1027198920288186"
+  },
+  {
+    "id": 620,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1074663740534447"
+  },
+  {
+    "id": 621,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6074150208794646"
+  },
+  {
+    "id": 622,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2854594499769238"
+  },
+  {
+    "id": 623,
+    "text": "Support Calls: -0.963289963823565 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0316612894742936"
+  },
+  {
+    "id": 624,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.2740989295430836"
+  },
+  {
+    "id": 625,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2301968378330628"
+  },
+  {
+    "id": 626,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.281373089072581"
+  },
+  {
+    "id": 627,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 1.4890316776499732"
+  },
+  {
+    "id": 628,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.0198231067952563"
+  },
+  {
+    "id": 629,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1584910558181753"
+  },
+  {
+    "id": 630,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.2866611512056876"
+  },
+  {
+    "id": 631,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5948283676534472"
+  },
+  {
+    "id": 632,
+    "text": "Support Calls: -1.1335709632441553 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6094566324678954"
+  },
+  {
+    "id": 633,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2799501404840545"
+  },
+  {
+    "id": 634,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.8633436364751528"
+  },
+  {
+    "id": 635,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.8872455638134485"
+  },
+  {
+    "id": 636,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -2.011498815511783"
+  },
+  {
+    "id": 637,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.2475026745025221"
+  },
+  {
+    "id": 638,
+    "text": "Support Calls: -0.7447744662348144 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2179784985161426"
+  },
+  {
+    "id": 639,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4864465401187037"
+  },
+  {
+    "id": 640,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4169868612047554"
+  },
+  {
+    "id": 641,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.316369043163392"
+  },
+  {
+    "id": 642,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.858781752388299"
+  },
+  {
+    "id": 643,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.286812720680475"
+  },
+  {
+    "id": 644,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2727456588395325"
+  },
+  {
+    "id": 645,
+    "text": "Support Calls: 1.1862856758374625 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1340956575569911"
+  },
+  {
+    "id": 646,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6714925282119172"
+  },
+  {
+    "id": 647,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.6341714422943849"
+  },
+  {
+    "id": 648,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.7867369359430813"
+  },
+  {
+    "id": 649,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4766145416391212"
+  },
+  {
+    "id": 650,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1593810211977928"
+  },
+  {
+    "id": 651,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.0735629310204011"
+  },
+  {
+    "id": 652,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0484140561317796"
+  },
+  {
+    "id": 653,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.1583215386030102"
+  },
+  {
+    "id": 654,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7728214435769263"
+  },
+  {
+    "id": 655,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6386388371507402"
+  },
+  {
+    "id": 656,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.5156609611535197"
+  },
+  {
+    "id": 657,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.0882412508547994"
+  },
+  {
+    "id": 658,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4178523950209593"
+  },
+  {
+    "id": 659,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4788936732030451"
+  },
+  {
+    "id": 660,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.2605224716072592"
+  },
+  {
+    "id": 661,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.540698362798641"
+  },
+  {
+    "id": 662,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.388523049779606"
+  },
+  {
+    "id": 663,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4095611322004708"
+  },
+  {
+    "id": 664,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.761460923143086"
+  },
+  {
+    "id": 665,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.3336597991102444"
+  },
+  {
+    "id": 666,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.8969231258004732"
+  },
+  {
+    "id": 667,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7177283486482303"
+  },
+  {
+    "id": 668,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -2.257298777501349"
+  },
+  {
+    "id": 669,
+    "text": "Support Calls: -1.068347148330745 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1950093171660747"
+  },
+  {
+    "id": 670,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.9253869372256226"
+  },
+  {
+    "id": 671,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4349887144752535"
+  },
+  {
+    "id": 672,
+    "text": "Support Calls: -0.5204548239576857 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.2342270718013122"
+  },
+  {
+    "id": 673,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.1687426640147636"
+  },
+  {
+    "id": 674,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.0774438792288232"
+  },
+  {
+    "id": 675,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4084168909981056"
+  },
+  {
+    "id": 676,
+    "text": "Support Calls: -0.3078753147626392 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.808064083024988"
+  },
+  {
+    "id": 677,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.685178176318738"
+  },
+  {
+    "id": 678,
+    "text": "Support Calls: 2.1851606442886027 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.3417542461343835"
+  },
+  {
+    "id": 679,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4900818094039494"
+  },
+  {
+    "id": 680,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.3359755800961587"
+  },
+  {
+    "id": 681,
+    "text": "Support Calls: 0.5203690302033689 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.1171439360404693"
+  },
+  {
+    "id": 682,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.255978535260783"
+  },
+  {
+    "id": 683,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.545429180155393"
+  },
+  {
+    "id": 684,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -1.901312625654391"
+  },
+  {
+    "id": 685,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -0.718930049876994"
+  },
+  {
+    "id": 686,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.5271909988025248"
+  },
+  {
+    "id": 687,
+    "text": "Support Calls: -0.569104416644463 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.7478750814538275"
+  },
+  {
+    "id": 688,
+    "text": "Support Calls: -0.8114642610648182 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.323049892439811"
+  },
+  {
+    "id": 689,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.4295490828673594"
+  },
+  {
+    "id": 690,
+    "text": "Support Calls: -0.1455476154307246 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.9161906283029096"
+  },
+  {
+    "id": 691,
+    "text": "Support Calls: 0.1874107073863221 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.4738175075888946"
+  },
+  {
+    "id": 692,
+    "text": "Support Calls: 1.852202321471556 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4017633403028706"
+  },
+  {
+    "id": 693,
+    "text": "Support Calls: 1.5192439986545092 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.217804133385624"
+  },
+  {
+    "id": 694,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 0.6667036668834998"
+  },
+  {
+    "id": 695,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: 0.8152007473682308"
+  },
+  {
+    "id": 696,
+    "text": "Support Calls: -1.1274442691320596 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: -0.4480845391715102"
+  },
+  {
+    "id": 697,
+    "text": "Support Calls: -1.144422583881865 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.094904152390841"
+  },
+  {
+    "id": 698,
+    "text": "Support Calls: -0.4785059382477714 | Contract Length_Monthly: -0.4364357804719848 | Total Spend: 1.1661013827602322"
+  },
+  {
+    "id": 699,
+    "text": "Support Calls: 0.8533273530204156 | Contract Length_Monthly: 2.2912878474779204 | Total Spend: -1.9055505560335213"
+  }
+]

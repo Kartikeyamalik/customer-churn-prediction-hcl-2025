@@ -1,0 +1,16 @@
+Top 3 Churn Features
+1. Feature     : Support Calls
+   Weight      : 0.5
+   p-value     : 8.181e-58
+   Correlation : 0.5636
+
+2. Feature     : Contract Length_Monthly
+   Weight      : 0.3
+   p-value     : 6.912e-31
+   Correlation : 0.4229
+
+3. Feature     : Total Spend
+   Weight      : 0.2
+   p-value     : 1.099e-30
+   Correlation : -0.4142
+

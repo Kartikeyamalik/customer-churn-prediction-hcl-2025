@@ -1,0 +1,25 @@
+```json
+{
+  "summary": "The churned customers all have a monthly contract and a relatively high number of support calls.  Their total spend is either low or negative, indicating that they are not deriving sufficient value from the product.  The combination of short‑term commitment, frequent support interactions, and low spend points to a classic “dissatisfaction + low perceived value” churn pattern.  Likely causes include: 1) difficulty using the product, 2) lack of visible ROI, 3) insufficient proactive support, and 4) a perception that the monthly plan is too expensive for the value received.",
+  "strategies": [
+    {
+      "name": "Dedicated Support Escalation",
+      "description": "Assign a senior support engineer or account manager to high‑call customers to resolve issues faster and build trust.",
+      "effort": "High (resource allocation, training)",
+      "impact": "Very High (reduces churn, increases satisfaction)"
+    },
+    {
+      "name": "Self‑Service Knowledge Base & Video Library",
+      "description": "Create searchable articles and short tutorials that address the most common support topics for these customers.",
+      "effort": "Medium (content creation, platform integration)",
+      "impact": "High (lowers support volume, empowers users)"
+    },
+    {
+      "name": "Proactive Health Check Calls",
+      "description": "Schedule quarterly or monthly check‑in calls to identify pain points before they lead to support tickets.",
+      "effort": "Medium (CRM workflow, staff time)",
+      "impact": "High (prevents churn, uncovers upsell opportunities)"
+    },
+    {
+      "name": "Flexible Pricing / Usage‑Based Add‑Ons",
+      "description": "Offer a pay‑as‑you‑go add‑on or a discount for upgrading to a
